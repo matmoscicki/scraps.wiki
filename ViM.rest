@@ -1,0 +1,14 @@
+ViM
+=====
+
+EasyAlign
+------------
+
+Align with spaces::
+
+    :EasyAlign * /[ ]\+/ {'l':0,'r':0}
+
+* ``*`` - all
+* ``/[ ]\+/`` - spaces
+* ``'l':0`` - no left margin
+* ``'r':0`` - no right margin
